@@ -42,7 +42,7 @@ Our proposal described three agents (Pricing, Content, Customer Service) "workin
 
 So we just settled for a 50/50 split: two people on the backend (me included), and two on the frontend. We hadn't decided which features we were building.
 
-At this point, you may already guess how that went. It took me days just to get a handful of API endpoints working. Meanwhile, the frontend pair vibe-coded a genuinely good-looking dashboard. When I finally tried to connect the two, I discovered that the features on the frontend and the features on the backend barely overlapped (a Jaccard similarity of 0.5, maybe, if I'm being generous), and that the dashboard was full of demo data hardcoded deep into the components.
+At this point, you may already guess how that went. It took me days just to get a handful of API endpoints working. Meanwhile, the frontend pair vibe-coded a genuinely good-looking dashboard. When I finally tried to connect the two, I discovered that the features on the frontend and the features on the backend barely overlapped (only about half the features can be wired, if I'm being generous), and that the dashboard was full of demo data hardcoded deep into the components.
 
 The business side got whatever time was left, which turned out to be the last few days (including the time to design the slides). As a result, we mostly recycled the content from round 1's proposal.
 
