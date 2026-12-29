@@ -20,6 +20,7 @@ I like building AI systems that solve real problems, and I'm curious about what 
 ## Things I've built
 - **Agicom** (*GDGoC Hackathon Vietnam 2026, national champion*): a multi-agent AI system that helps small e-commerce shops handle customer service, content and risk. *Read the story:* [*How we went from eliminated to champion*](https://hmd-dsai.github.io/blog/20260621-gdgoc-hackathon-champion/).
 - **Skillora** (*GDG-HUST Internal Hackathon 2026, champion*): a platform that analyzes students' GitHub repositories and turns their skills into a personalized skill tree.
+- **SimuSTEM** (*AI Thực chiến 2026, top 100*): a web app that teaches lower-secondary students math and physics through interactive simulations, with an AI tutor.
 - **Vietnamese clinical concept extraction** (*Viettel AI Race 2026*): a pipeline that pulls medical concepts out of Vietnamese clinical notes and maps them to standard medical codes.
 - **RAG for multiple-choice QA** (*VNPT AI Hackathon 2025*): a retrieval pipeline that helps an LLM answer questions across many domains.
 
@@ -44,7 +45,7 @@ Want the one-page version?
   </a>
 </p>
 
-<p align="center"><em>Last updated: October 2026</em></p>
+<p align="center"><em>Last updated: December 2026</em></p>
 
 ## Contact me
 - **Email:** [hoangminhduc.als@gmail.com](mailto:hoangminhduc.als@gmail.com)
